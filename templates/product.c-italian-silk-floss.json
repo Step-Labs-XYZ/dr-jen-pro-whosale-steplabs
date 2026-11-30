@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "c_product_topbar_zrebdC": {
@@ -55,9 +64,9 @@
           "type": "price_stock",
           "settings": {
             "unit_label": "unit",
-            "show_payment_terms": false,
+            "count_label": "50 count",
             "retail_text": "",
-            "count_label": "50 count"
+            "show_payment_terms": false
           }
         },
         "product_pills_mobile": {
@@ -217,6 +226,7 @@
           "type": "subscribe_selector",
           "settings": {
             "badge_text": "Save up to {PERCENT}%",
+            "show_interval_suffix": true,
             "badge_bg_color": "#ffffff",
             "badge_text_color": "#002c41",
             "accent_color": "#0862df",
@@ -229,8 +239,7 @@
             "benefit_2": "Swap or cancel anytime",
             "benefit_3": "Delivered on time every month",
             "delivery_label": "Deliver every:",
-            "onetime_label": "Buy one time",
-            "show_interval_suffix": true
+            "onetime_label": "Buy one time"
           }
         },
         "terms_text_D4JHqM": {
@@ -267,9 +276,9 @@
         "#c-prod-template--20566021374120__c_product_page_QCgTQb .c-prod__badge-right--image {max-width: 140px !important;}"
       ],
       "settings": {
+        "gallery_max_media": 7,
         "bg_color": "#ffffff",
         "gallery_bg": "#f8f6f6",
-        "gallery_max_media": 7,
         "design_v2": true,
         "enable_main_image_navigation_arrows": false,
         "enable_infinite_gallery": true,
@@ -277,6 +286,7 @@
         "hide_thumbs_mobile": true,
         "hide_dots_desktop": true,
         "image_caption": "Avocado Oil Coating | Microplastic-Free Glide",
+        "image_caption_hide_mobile": true,
         "badge_left": "",
         "badge_right_svg": "",
         "badge_right_1": "",
@@ -287,8 +297,7 @@
         "pad_top_desk": 60,
         "pad_bot_desk": 60,
         "pad_top_mob": 30,
-        "pad_bot_mob": 30,
-        "image_caption_hide_mobile": true
+        "pad_bot_mob": 30
       }
     },
     "c_feature_cards_NWW46z": {
@@ -476,12 +485,10 @@
       "block_order": [
         "tolstoy_ads_image_video_tolstoy_builder_wHgh3F"
       ],
-      "settings": {
-        "include_margins": true
-      },
       "custom_css": [
         "@media (min-width: 900px) {tolstoy-widget {display: block; padding-top: 60px;}}"
-      ]
+      ],
+      "settings": {}
     },
     "c_comparison_table_custom_fN9Cd3": {
       "type": "c-comparison-table-custom",
@@ -614,18 +621,14 @@
       "name": "C - FAQ Section",
       "settings": {
         "design_v2": true,
+        "v2_start_open": false,
         "bg_color": "#ffffff",
         "title": "Frequently Asked Questions",
         "mobile_alignment": "left",
         "pad_top_desk": 80,
         "pad_bot_desk": 40,
-        "pad_left_desk": 60,
-        "pad_right_desk": 60,
         "pad_top_mob": 50,
-        "pad_bot_mob": 50,
-        "pad_left_mob": 30,
-        "pad_right_mob": 30,
-        "v2_start_open": false
+        "pad_bot_mob": 50
       }
     },
     "c_customer_words": {

@@ -378,29 +378,7 @@
       "type": "c-clinically-backed",
       "name": "C - Clinically Backed",
       "settings": {
-        "bg_color": "#ffffff",
-        "image_1": "shopify://shop_images/image_1290.png",
-        "label_1": "Low-\nGrade nHAp",
-        "image_2": "shopify://shop_images/image_1291.png",
-        "label_2": "Premium-\nGrade nHAp",
-        "title": "Not all Nano-hydroxyapatite is equal",
-        "description": "Dr. Jen sources premium Nano-hydroxyapatite crystals engineered for optimal particle size and delivered at the ideal 10% concentration",
-        "stat1_label": "PROVEN OPTIMAL",
-        "stat1_value": "10%",
-        "stat1_desc": "Nano-hydroxyapatite concentration",
-        "stat2_label": "FULL FORMULA STRENGTH",
-        "stat2_value": "free",
-        "stat2_desc": "from harsh chemicals",
-        "detail_label": "PREMIUM CRYSTAL QUALITY",
-        "detail_title": "High-Purity nHAp",
-        "detail_text": "While cheaper formulations source lower grande Nano-hydroxyapatite,  Dr. Jen sources Premium Grade Nano-hydroxyapatite for higher performance.",
-        "sccs_quote": "",
-        "btn_text": "",
-        "btn_url": "/",
-        "pad_top_desk": 80,
-        "pad_bot_desk": 80,
-        "pad_top_mob": 50,
-        "pad_bot_mob": 50
+        "bg_color": "#ffffff"
       }
     },
     "rev_es_pdp_img_text_cta_UNRDEN": {
