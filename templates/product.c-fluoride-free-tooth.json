@@ -88,7 +88,7 @@
           "type": "title",
           "settings": {
             "title_source": "secondary",
-            "secondary_title": "Fluoride-Free 10% Premium Nano-hydroxyapatite Toothpaste — 12/24 Pack",
+            "secondary_title": "Nano-Hydroxyapatite Toothpaste — 12/24 Pack",
             "secondary_title_line2": ""
           }
         },
@@ -109,7 +109,7 @@
         "description_block_jyEXcG": {
           "type": "description_block",
           "settings": {
-            "description": "<p>Breakthrough fluoride-free toothpaste for your patients. Dr. Jen's delivers 10% premium Nano-hydroxyapatite with a proprietary essential oil complex, providing clinically proven cavity protection, deep enamel remineralization, and sensitivity relief without fluoride. Cleaner ingredients your patients can trust, and you can confidently recommend.</p>"
+            "description": "<p>Breakthrough fluoride-free toothpaste for your patients. Dr. Jen's delivers nano-hydroxyapatite with a proprietary essential oil complex. Cleaner ingredients your patients can trust, and you can confidently recommend.</p>"
           }
         },
         "variant_cards_MBMMJm": {
@@ -194,7 +194,7 @@
         "badge_left": "",
         "badge_right_svg": "shopify://shop_images/Group_48097983_1.png",
         "badge_right_1": "#1",
-        "badge_right_2": "ONLY NATURALLY DERIVED TOOTHPASTE",
+        "badge_right_2": "",
         "pad_top_desk": 60,
         "pad_bot_desk": 60,
         "pad_top_mob": 30,
@@ -209,7 +209,7 @@
           "settings": {
             "icon_image": "shopify://shop_images/water_drop.svg",
             "svg_code": "",
-            "text": "Clinically Proven Protection"
+            "text": ""
           }
         },
         "badge_4RbpAg": {
@@ -217,7 +217,7 @@
           "settings": {
             "icon_image": "shopify://shop_images/verified.svg",
             "svg_code": "",
-            "text": "Dentist Developed & Approved"
+            "text": ""
           }
         },
         "badge_8rBxcm": {
@@ -225,7 +225,7 @@
           "settings": {
             "icon_image": "shopify://shop_images/reviews.svg",
             "svg_code": "",
-            "text": "Over 360,000 Cleaner Smiles"
+            "text": ""
           }
         },
         "badge_9j37Jb": {
@@ -233,7 +233,7 @@
           "settings": {
             "icon_image": "shopify://shop_images/nest_eco_leaf.svg",
             "svg_code": "",
-            "text": "100% Proven Ingredients"
+            "text": ""
           }
         },
         "badge_Qmnxd7": {
@@ -241,7 +241,7 @@
           "settings": {
             "icon_image": "shopify://shop_images/reviewss.svg",
             "svg_code": "",
-            "text": "Made in USA"
+            "text": ""
           }
         }
       },
@@ -255,11 +255,11 @@
       "name": "C Study Chart",
       "settings": {
         "sl_anchor_id": "",
-        "heading": "What Does Your Patients Enamel Really Need in Your Fluoride Toothpaste?",
-        "subheading": "The answer is easy: Optimal cavity protection and remineralization",
-        "subtitle": "The 10% Premium Difference",
-        "body_text": "<p>In a Pilot Study conducted in December 2023, Dr. Jen's Super Paste (10% Nano-hydroxyapatite, 0.22% fluoride, and xylitol) was tested against a high-prescription fluoride toothpaste containing 5000 ppm. Dr. Jen's Super Paste delivered six times higher levels of remineralization.</p>",
-        "chart_image": "shopify://shop_images/Frame_1484580905_5.png",
+        "heading": "",
+        "subheading": "",
+        "subtitle": "",
+        "body_text": "",
+        "chart_image": "",
         "bg_color": "#f7f7f7",
         "color_heading": "#002c41",
         "color_body": "#4b5563",
@@ -271,30 +271,32 @@
         "pad_bot_mob": 0,
         "pad_top_desk": 80,
         "pad_bot_desk": 80
-      }
+      },
+      "disabled": true
     },
     "c_dr_jen_difference_yWMcpP": {
       "type": "c-dr-jen-difference",
       "name": "C Dr. Jen Difference",
       "settings": {
-        "heading": "<p>Premium Grade nHAp</p>",
-        "description": "<p>Premium-grade Nano-hydroxyapatite is proven to deliver optimal levels of protection, reduction in acid-causing bacteria, and hypersensitivity management when used at concentrations of 10%</p>",
-        "bold_text": "<p><strong>While cheaper formulations source lower grade Nano-hydroxyapatite, Dr. Jen's sources premium grade Nano-hydroxyapatite for higher performance.</strong></p>",
-        "secondary_text": "<p>That's the exact specification the Scientific Committee on Consumer Safety (SCCS) has officially recognized as safe:</p>",
-        "scientific_image": "shopify://shop_images/logo-2.png",
-        "scientific_quote": "<p><em>\"Based on the data provided, the SCCS considers hydroxyapatite (nano) safe when used at concentrations up to 10% in toothpaste — composed of rod-shaped particles.\"</em></p>",
-        "crystal_heading": "Does quality of the crystal matter?",
-        "crystal_description": "<p>Crystals have to be 'Nano' in size to be able to penetrate the enamel surface pores and dentin tubules.</p>",
-        "low_grade_image": "shopify://shop_images/Group_1000007150.png",
-        "low_grade_label": "Low-Grade nHAp",
-        "premium_grade_image": "shopify://shop_images/Group_1000007167.png",
-        "premium_grade_label": "Premium Grade nHAp",
+        "heading": "",
+        "description": "<p>Nano-hydroxyapatite is an ingredient used in Dr. Jen’s toothpaste formulas.</p>",
+        "bold_text": "<p><strong>Refer to each product’s ingredient list for formula details.</strong></p>",
+        "secondary_text": "",
+        "scientific_image": "",
+        "scientific_quote": "",
+        "crystal_heading": "",
+        "crystal_description": "",
+        "low_grade_image": "",
+        "low_grade_label": "",
+        "premium_grade_image": "",
+        "premium_grade_label": "",
         "bg_color": "#ffffff",
         "heading_color": "#002c41",
         "text_color": "#000000",
         "padding_top": 64,
         "padding_bottom": 64
-      }
+      },
+      "disabled": true
     },
     "c_fluoride_free_pitch_FwhAWT": {
       "type": "c-fluoride-free-pitch",
@@ -302,24 +304,24 @@
         "feature_mN3baP": {
           "type": "feature",
           "settings": {
-            "title": "Fluoride-Free Formula",
-            "body": "<p>Advanced oral health without fluoride, premium-grade nano-hydroxyapatite at 10% concentration.</p>",
+            "title": "",
+            "body": "",
             "open_by_default": false
           }
         },
         "feature_mUUTap": {
           "type": "feature",
           "settings": {
-            "title": "Clean Formula",
-            "body": "<p>No SLS, no artificial sweeteners and no synthetic flavoring.</p>",
+            "title": "",
+            "body": "",
             "open_by_default": false
           }
         },
         "feature_HPUVg6": {
           "type": "feature",
           "settings": {
-            "title": "Trusted by Professionals",
-            "body": "<p>Recommended and used by 500+ dentists across 6 continents.</p>",
+            "title": "",
+            "body": "",
             "open_by_default": false
           }
         }
@@ -336,17 +338,18 @@
         "heading_color": "#002c41",
         "body_color": "#000000",
         "divider_color": "#3d441e",
-        "heading": "Why Your Patients \nDeserve Fluoride-Free",
-        "body": "<p>The cleaner toothpaste alternative for patients who prefer fluoride-free care, built on 10% premium Nano-hydroxyapatite and a proprietary essential oil complex. Unlike conventional toothpastes that rely on fluoride and petroleum-based ingredients, Dr. Jen's Fluoride-Free delivers clinically proven cavity protection and deep enamel remineralization with cleaner ingredients you can trust.</p>",
-        "comparison_label": "See the Difference at the Microscopic Level:",
-        "comparison_image": "shopify://shop_images/Frame_1618873401_d214a5d2-0f05-4ba9-b9a1-9723e7830997.png",
-        "comparison_image_alt": "Microscopic before-and-after comparison of enamel surface treated with Dr. Jen's Fluoride-Free toothpaste",
-        "before_label": "Before",
-        "after_label": "After",
-        "product_image": "shopify://shop_images/Frame_1484580905.png",
+        "heading": "",
+        "body": "",
+        "comparison_label": "",
+        "comparison_image": "",
+        "comparison_image_alt": "",
+        "before_label": "",
+        "after_label": "",
+        "product_image": "",
         "product_image_alt": "Dr. Jen's Fluoride-Free toothpaste tube",
         "collapse_others": true
-      }
+      },
+      "disabled": true
     },
     "c_comparison_table_qEw8Un": {
       "type": "c-comparison-table",
@@ -354,7 +357,7 @@
         "row_yfYxzq": {
           "type": "row",
           "settings": {
-            "title": "Premium-Grade nHAp at 10% Concentration",
+            "title": "",
             "our_has": true,
             "other_has": false
           }
@@ -362,7 +365,7 @@
         "row_88WUQ7": {
           "type": "row",
           "settings": {
-            "title": "EU-Certified Rod-Shaped nHAp Crystals",
+            "title": "",
             "our_has": true,
             "other_has": false
           }
@@ -370,7 +373,7 @@
         "row_mbmh4m": {
           "type": "row",
           "settings": {
-            "title": "Dentist Developed & Owned",
+            "title": "",
             "our_has": true,
             "other_has": false
           }
@@ -378,7 +381,7 @@
         "row_XTQycR": {
           "type": "row",
           "settings": {
-            "title": "Cleaner Ingredients",
+            "title": "",
             "our_has": true,
             "other_has": false
           }
@@ -386,7 +389,7 @@
         "row_Jn4WH8": {
           "type": "row",
           "settings": {
-            "title": "No SLS, No Titanium Dioxide, No Artificial Color",
+            "title": "",
             "our_has": true,
             "other_has": false
           }
@@ -394,7 +397,7 @@
         "row_gMx4E9": {
           "type": "row",
           "settings": {
-            "title": "Made in an FDA-Registered Facility (USA)",
+            "title": "",
             "our_has": true,
             "other_has": false
           }
@@ -402,7 +405,7 @@
         "row_EUQNFE": {
           "type": "row",
           "settings": {
-            "title": "Xylitol for Oral Microbiome Balance",
+            "title": "",
             "our_has": true,
             "other_has": false
           }
@@ -410,7 +413,7 @@
         "row_YfjER6": {
           "type": "row",
           "settings": {
-            "title": "Proprietary Essential Oil Complex",
+            "title": "",
             "our_has": true,
             "other_has": false
           }
@@ -418,7 +421,7 @@
         "row_bcgE8f": {
           "type": "row",
           "settings": {
-            "title": "Transparent, Science-Backed Formula",
+            "title": "",
             "our_has": true,
             "other_has": false
           }
@@ -426,7 +429,7 @@
         "row_4mmHTg": {
           "type": "row",
           "settings": {
-            "title": "Built for Daily, Long-Term Use",
+            "title": "",
             "our_has": true,
             "other_has": false
           }
@@ -446,17 +449,18 @@
       ],
       "name": "C - Comparison Table",
       "settings": {
-        "bg_color": "#ffffff",
+        "bg_color": "",
         "pre_title": "",
-        "title": "Everything Your Smile Needs, & Nothing It Doesn't",
-        "subtitle": "Dr. Jen's vs. other nano-hydroxyapatite toothpastes",
-        "our_title": "Fluoride-Free 10% Premium  Nano-hydroxyapatite",
-        "other_title": "Other Toothpaste",
+        "title": "",
+        "subtitle": "",
+        "our_title": "",
+        "other_title": "",
         "pad_top_desk": 80,
         "pad_bot_desk": 80,
         "pad_top_mob": 50,
         "pad_bot_mob": 50
-      }
+      },
+      "disabled": true
     },
     "c_blend_science_flavor_v2_PKeJHb": {
       "type": "c-blend-science-flavor-v2",
@@ -464,7 +468,7 @@
         "bullet_LE9MpT": {
           "type": "bullet",
           "settings": {
-            "text": "Triple the proven remineralizing ingredients using 10% nano Hydroxyapatite, xylitol and fluoride.\nProprietary formulation for balancing pH and managing halitoses.\n10% Nano Hydroxyapatite. proven enamel remineralization.\nXylitol- Low Abrasion – Helps whitens"
+            "text": "Toothpaste formula with nano-hydroxyapatite."
           }
         },
         "ingredient_TtrBdY": {
@@ -595,8 +599,8 @@
       "type": "c-nhap-comparison-v2",
       "name": "C nHAp Comparison v2",
       "settings": {
-        "heading": "Not All Nano-Hydroxyapatite is Create Equal",
-        "subheading": "The quality, purity, and crystal structure of nHAp directly impact biocompatibility, safety, and remineralization.",
+        "heading": "",
+        "subheading": "",
         "max_width": 1400,
         "bg_color": "#ffffff",
         "grid_gap": 24,
@@ -644,41 +648,42 @@
         "footer_body_size": 11,
         "footer_body_font_weight": "400",
         "footer_text_color": "#ffffff",
-        "col1_header_bg": "#cd6666",
-        "col1_footer_bg": "#cd6666",
+        "col1_header_bg": "",
+        "col1_footer_bg": "",
         "col1_label": "",
-        "col1_title": "GENERIC NANO HYDROXYAPATITE  TOOTHPASTE BRANDS",
+        "col1_title": "",
         "col1_subtitle": "",
-        "col1_image": "shopify://shop_images/Frame_2147226023.png",
-        "col1_item1": "THE PROBLEM",
-        "col1_item2": "Irregular shapes and sizes",
-        "col1_item3": "Larger particle size",
-        "col1_item4": "Lower purity with more impurities",
-        "col1_item5": "Inconsistent performance",
-        "col1_item6": "Lower biocompatibility",
-        "col1_item7": "Less effective remineralization",
-        "col1_footer_title": "LOWER PERFORMANCE",
-        "col1_footer_text": "May lead to inconsistent results  and reduced patient outcomes.",
-        "col1_footer_title2": "LOWER PRICE",
-        "col1_footer_text2": "$ (Lowest Cost)",
-        "col3_header_bg": "#499db3",
-        "col3_footer_bg": "#499db3",
+        "col1_image": "",
+        "col1_item1": "",
+        "col1_item2": "",
+        "col1_item3": "",
+        "col1_item4": "",
+        "col1_item5": "",
+        "col1_item6": "",
+        "col1_item7": "",
+        "col1_footer_title": "",
+        "col1_footer_text": "",
+        "col1_footer_title2": "",
+        "col1_footer_text2": "",
+        "col3_header_bg": "",
+        "col3_footer_bg": "",
         "col3_label": "",
-        "col3_title": "DR. JEN'S PREMIUM FORMULATIONSPREMIUM-GRADE NANO HYDROXYAPATITE",
+        "col3_title": "",
         "col3_subtitle": "",
-        "col3_image": "shopify://shop_images/Frame_2147226023_1.png",
-        "col3_item1": "THE ADVANTAGE",
-        "col3_item2": "Uniform rod-shaped crystals",
-        "col3_item3": "Ultra-high purity",
-        "col3_item4": "Nano-sized for optimal absorption",
-        "col3_item5": "High biocompatibility",
-        "col3_item6": "Consistent, reliable performance",
-        "col3_item7": "Superior remineralization and protection",
-        "col3_footer_title": "SUPERIOR PERFORMANCE",
-        "col3_footer_text": "Maximum enamel repair and protection for long-term oral health.",
-        "col3_footer_title2": "PREMIUM PRICE",
-        "col3_footer_text2": "$$$ – $$$$ (Up to 6X Higher Cost)"
-      }
+        "col3_image": "",
+        "col3_item1": "",
+        "col3_item2": "",
+        "col3_item3": "",
+        "col3_item4": "",
+        "col3_item5": "",
+        "col3_item6": "",
+        "col3_item7": "",
+        "col3_footer_title": "",
+        "col3_footer_text": "",
+        "col3_footer_title2": "",
+        "col3_footer_text2": ""
+      },
+      "disabled": true
     },
     "product-content": {
       "type": "product-content",
@@ -699,14 +704,14 @@
           "type": "faq_item",
           "settings": {
             "question": "Is Dr. Jen's toothpaste safe to use?",
-            "answer": "<p>Dr. Jen's is the #1 dentist-recommended nano-hydroxyapatite toothpaste, trusted by dental professionals nationwide. Dr. Jen has spent six years perfecting these advanced formulations, sourcing the highest-grade nano-hydroxyapatite available.<br/><br/>Our rod-shaped crystals meet rigorous EU safety standards for synthetic nHAp, and our eggshell nHAp is ISO certified. While other brands have approached us wanting to use our premium sources, we protect the integrity of our supply chain to ensure every tube meets our exacting standards.</p>"
+            "answer": "<p>Dr. Jen’s formulas include nano-hydroxyapatite. Please refer to each product’s ingredient list for formula details.</p>"
           }
         },
         "faq_item_X9HyFN": {
           "type": "faq_item",
           "settings": {
             "question": "Which formula is right for me?",
-            "answer": "<p><strong>Dr. Jen Super Paste</strong> combines 10% nano-hydroxyapatite with fluoride, clinically proven to outperform fluoride-only toothpastes. This triple-action formula uses nano-hydroxyapatite, fluoride, and xylitol to keep enamel strong and resilient. Available in Mint and Strawberry.<br/><br/><strong>Dr. Jen Fluoride-Free</strong> is backed by independent remineralizing studies showing our 10% Premium Nano-hydroxyapatite toothpaste can outperform fluoride toothpaste. Blended with our proprietary essential oils to support a healthy oral microbiome. Available in Mint and Strawberry.<br/><br/><strong>Dr. Jen Eggshell </strong>is the first and only naturally-derived nHAp toothpaste, formulated with 10% eggshell nano-hydroxyapatite. Eggshells naturally contain magnesium and zinc, which promote higher mineral uptake for enhanced enamel protection. Available in Cool Mint and Orange Mango.</p>"
+            "answer": "<p>Check the product description and ingredient list to compare the available formulas.</p>"
           }
         },
         "faq_item_d8m7YW": {
@@ -727,7 +732,7 @@
           "type": "faq_item",
           "settings": {
             "question": "Why does Dr. Jen's cost more than other toothpastes?",
-            "answer": "<p>There's something we want you to know because behind every tube is a story that started long before it reached your bathroom shelf.<br/><br/><strong>It began in a hospital room.</strong><br/><br/>Years ago, Dr. Jen's daughter became dangerously ill with a life-threatening stomach condition. As any parent would, Dr. Jen searched for every way to support her daughter's healing, down to the smallest details, including something as simple as toothpaste.<br/><br/>What she discovered shocked her.<br/><br/>Fluoride-free toothpastes aren't regulated. Brands can claim \"nano-hydroxyapatite\" while using cheap, low-quality versions or including so little that it does almost nothing. Labels didn't tell the full truth, and Dr. Jen couldn't find a single toothpaste that matched what the science said her daughter needed.<br/><br/>In that hospital room, one thing became clear:<strong> if the right toothpaste didn't exist, she would have to create it.</strong><br/><br/><strong>A mother's worry became a mission.</strong><br/><br/>Dr. Jen spent years studying particle size, purity, concentration, safety, and biocompatibility. She rejected anything that didn't meet the highest standard, even when it cost more.<br/><br/>Only true high-grade nano-hydroxyapatite<br/>Only the optimal concentration proven to protect enamel<br/>Only clean, gut-friendly ingredients gentle enough for someone fighting for their health<br/>No shortcuts. No compromises. Just a formula built with the same care she wanted for her own child.<br/><br/><strong>That's why our toothpaste costs more. </strong>Because it was never created to be the cheapest. It was created to be the safest, the purest, and the most effective. Born from fear, love, science, and the determination of a mother who refused to settle.<br/><strong><br/>And yet, it comes down to 25 cents a day.</strong><br/><br/>For up to 25 cents per day, you give your enamel the level of protection research actually supports, without the gut-disrupting ingredients found in many conventional formulas. About the same as your morning coffee, but for your long-term health.</p>"
+            "answer": "<p>Dr. Jen’s toothpaste formulas include nano-hydroxyapatite. Please refer to each product’s ingredient list for formula details.</p>"
           }
         },
         "faq_item_Y4VXLd": {
