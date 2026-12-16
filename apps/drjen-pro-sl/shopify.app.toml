@@ -1,0 +1,18 @@
+# drjen-pro-sl: Step Labs' read-only app on dr-jen-wholesale.myshopify.com.
+# One app for the Step Labs Brain and the Step Labs Dashboard: the brain's OAuth callback
+# stores the token, and the dashboard reads Shopify through the brain. See README.md.
+
+client_id = "ab52f26e3affb1c64be536d070876500"
+name = "drjen-pro-sl"
+application_url = "https://mcp.steplabs.xyz"
+embedded = false
+
+[access_scopes]
+# The 18 read-only scopes the Step Labs Brain requests (pnpm roi:install). No write scope.
+scopes = "read_all_orders,read_analytics,read_content,read_customers,read_discounts,read_files,read_inventory,read_locales,read_markets,read_metaobject_definitions,read_metaobjects,read_online_store_pages,read_orders,read_products,read_publications,read_reports,read_shipping,read_themes"
+
+[auth]
+redirect_urls = [ "https://mcp.steplabs.xyz/shopify/callback" ]
+
+[webhooks]
+api_version = "2026-10"
