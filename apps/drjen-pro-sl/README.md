@@ -8,8 +8,9 @@ store; the dashboard holds no Shopify token of its own.
 - Distribution: custom, to `dr-jen-wholesale.myshopify.com` only.
 - Scopes: the 18 read-only scopes in `shopify.app.toml`, including `read_all_orders`
   (access request approved in the Dev Dashboard).
-- Protected customer data: level 1 only (orders and customer ids; no name, email, phone or address),
-  enabled in the Dev Dashboard.
+- Protected customer data: level 1 and level 2 (name, email, phone, address), enabled in the Dev
+  Dashboard. Shopify answers ShopifyQL (sessions, conversion rate) only with level 2. The brain's
+  store tools do not return customers.
 - IP allowlist: the Step Labs VPS (`72.60.24.36`, `2a02:4780:4:58e3::1`), enforced.
 - Token: the brain stores it on install as `shopify_drjen-pro_dr-jen-wholesale_readonly`.
 
