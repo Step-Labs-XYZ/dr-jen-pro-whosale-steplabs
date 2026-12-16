@@ -245,6 +245,10 @@
                   <a href="{{ block.settings.btn_url }}" class="chero-slide__btn" style="background:{{ section.settings.btn_bg }};color:{{ section.settings.btn_color }};">{{ block.settings.btn_label }}</a>
                 {%- endif -%}
 
+                {%- if block.settings.btn2_label != blank -%}
+                  <a href="{{ block.settings.btn2_url }}" class="chero-slide__btn chero-slide__btn--secondary" style="color:{{ section.settings.btn_bg }};border-color:{{ section.settings.btn_bg }};">{{ block.settings.btn2_label }}</a>
+                {%- endif -%}
+
               </div>
             </div>
           </div>
@@ -327,6 +331,7 @@
   #chero-slider-{{ section.id }} .chero-slide__bullet-desc  { color: var(--chero-text, var(--Black,#000)); font-family: var(--Body,Raleway); font-weight: 400; line-height: 120%; display: block; font-size: {{ section.settings.bullet_desc_size_mobile }}px; }
   #chero-slider-{{ section.id }} .chero-slide__btn { display: block; width: 100%; box-sizing: border-box; text-align: center; text-decoration: none; font-family: var(--Primary,Raleway); font-weight: 700; line-height: 120%; text-transform: uppercase; letter-spacing: 0.06em; padding: 12px 24px; border-radius: 44px; transition: opacity .2s; font-size: {{ section.settings.btn_size_mobile }}px; }
   #chero-slider-{{ section.id }} .chero-slide__btn:hover { opacity: .85; }
+  #chero-slider-{{ section.id }} .chero-slide__btn--secondary { margin-top: 12px; background: transparent; border: 2px solid; padding: 10px 22px; }
   #chero-slider-{{ section.id }} .chero-slide__offer-list { color: var(--chero-text, var(--Black,#000)); font-family: var(--Body,Raleway); font-weight: 400; line-height: 120%; font-size: 16px; margin: 0 0 16px; }
   #chero-slider-{{ section.id }} .chero-slide__offer-list ul,
   #chero-slider-{{ section.id }} .chero-slide__offer-list ol { margin: 0; padding-left: 24px; }
@@ -462,6 +467,7 @@
     #chero-slider-{{ section.id }} .chero-slide__bullet-desc  { font-size: {{ section.settings.bullet_desc_size_desktop }}px; }
     #chero-slider-{{ section.id }} .chero-slide__check svg    { width: {{ section.settings.bullet_size_desktop }}px; height: {{ section.settings.bullet_size_desktop }}px; }
     #chero-slider-{{ section.id }} .chero-slide__btn          { font-size: {{ section.settings.btn_size_desktop }}px; padding: 16px 24px; }
+    #chero-slider-{{ section.id }} .chero-slide__btn--secondary { padding: 14px 22px; }
     #chero-slider-{{ section.id }} .chero-slide__bullets      { gap: 14px; margin-bottom: 24px; }
     #chero-slider-{{ section.id }} .chero-slide--html { min-height: 0 !important; align-items: unset !important; justify-content: unset !important; }
     #chero-slider-{{ section.id }} .chero-slide__offer-list { font-size: 18px; }
@@ -726,6 +732,8 @@
         { "type": "header", "content": "🔵 Botón" },
         { "type": "text", "id": "btn_label", "label": "Texto del botón", "default": "SHOP NOW" },
         { "type": "url",  "id": "btn_url",   "label": "URL del botón" },
+        { "type": "text", "id": "btn2_label", "label": "Secondary button text", "info": "Optional outline button under the main one. Leave empty to hide it." },
+        { "type": "url",  "id": "btn2_url",   "label": "Secondary button URL" },
 
         { "type": "header", "content": "── TIPO 2 ──" },
         { "type": "header", "content": "🖼️ Fondos (Tipo 2)" },
