@@ -1,0 +1,27 @@
+{%- comment -%}
+  Wholesale no-resale notice, shown directly under every cart checkout button
+  (sections/main-cart.liquid and sections/mini-cart.liquid). Keeps the
+  Wholesale Program Policy and Terms of Service in front of the dental pro on
+  every order without adding a click. The policy link targets the stable anchor
+  in sections/c-wholesale-policy.liquid on the homepage.
+{%- endcomment -%}
+<p class="c-resale-notice">
+  By placing this order you agree to the
+  <a href="{{ routes.root_url }}#wholesale-program-policy">Wholesale Program Policy</a>
+  and
+  <a href="{{ shop.terms_of_service.url | default: '/policies/terms-of-service' }}">Terms of Service</a>.
+</p>
+{%- style -%}
+  .c-resale-notice {
+    margin: 10px 0 0;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+    color: rgba(var(--text-color), 0.7);
+  }
+  .c-resale-notice a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+{%- endstyle -%}

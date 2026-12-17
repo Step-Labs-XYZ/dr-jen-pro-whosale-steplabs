@@ -408,6 +408,7 @@
                   <span class="checkout-button__lock">{%- render 'icon' with 'lock' -%}</span>
                   {{- 'cart.general.checkout' | t -}}
                 </button>
+                {%- render 'c-resale-notice' -%}
               </div>
 
               {%- if section.settings.show_payment_methods and shop.enabled_payment_types.size > 0 -%}

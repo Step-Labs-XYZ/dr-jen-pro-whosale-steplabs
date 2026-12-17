@@ -390,6 +390,7 @@
           <span class="square-separator"></span>
           {{- cart.total_price | money_with_currency -}} {% endcomment %}
         </button>
+        {%- render 'c-resale-notice' -%}
       {%- else -%}
         <a href="{{ routes.cart_url }}" class="button button--primary button--full" data-no-instant>{{ 'cart.general.go_to_cart' | t }}</a>
       {%- endif -%}
