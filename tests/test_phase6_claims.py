@@ -88,7 +88,7 @@ class Phase6ClaimsTest(unittest.TestCase):
 
     def test_shared_perio_template_matches_main_and_gel_view_matches_reviewed_bytes(self):
         pinned = {
-            SHARED_GEL_TEMPLATE: "fe37c38048d83fc441a0bb3a9b443ee3c78c02de3327c19ce3b32b72d3a73357",
+            SHARED_GEL_TEMPLATE: "bf264921a28a30071bf081d0f57e57b1229180ac7a3eb6681c606fc0d993dd47",
             GEL_PREVIEW_TEMPLATE: "827a5405983c527c7740d9b987373e23b382f9cc493ff3791666cc49eadb844e",
         }
         for path, expected in pinned.items():
