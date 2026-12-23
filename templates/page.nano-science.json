@@ -110,7 +110,7 @@
         "img_card_link": "<p><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/ PMC5390120/pdf/joddd-11-14.pdf\" title=\"https://www.ncbi.nlm.nih.gov/pmc/articles/ PMC5390120/pdf/joddd-11-14.pdf\">https://www.ncbi.nlm.nih.gov/pmc/articles/ PMC5390120/pdf/joddd-11-14.pdf</a><br/><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/ PMC5390120/\" title=\"https://www.ncbi.nlm.nih.gov/pmc/articles/ PMC5390120/\">https://www.ncbi.nlm.nih.gov/pmc/articles/ PMC5390120/ </a></p>",
         "card_top_text": "Double the Proven Remineralizing Ingredients",
         "card_headline": "Nano-hydroxyapatite + Fluoride",
-        "card_desc": "<p>Dr. Jen’s Super Paste with Triple the clinically proven remineralizing ingredients using 10% nHAp with Fluoride and Xylitol. Clinically proven ingredients to outperform fluoride-alone toothpaste. Recommended for patients suffering from xerostomia, weak enamel, and hypersensitivity. Higher levels of remineralizing without the need for a prescription and enough to use twice a day.<br/><br/><strong>NHA toothpaste:</strong> 7% NHA + NaF<br/><strong>F toothpaste:</strong> contains only NaF</p>",
+        "card_desc": "<p>Dr. Jen’s Super Paste with Triple the clinically proven remineralizing ingredients using 10% nHAp with Fluoride and Xylitol. Recommended for patients suffering from xerostomia, weak enamel, and hypersensitivity. Higher levels of remineralizing without the need for a prescription and enough to use twice a day.<br/><br/><strong>NHA toothpaste:</strong> 7% NHA + NaF<br/><strong>F toothpaste:</strong> contains only NaF</p>",
         "mobile_image": "shopify://shop_images/image_10_2.png",
         "card_link": "",
         "card_bottom_text": ""
@@ -546,7 +546,7 @@
             "card_top_text": "Dr. Jen’s",
             "card_headline": "Strawberry Toothpaste",
             "card_subhead": "Fluorde Free Double Caries Protection with 10% nHAp and Xylitol",
-            "card_link": "<ul><li>Good for all ages</li><li>Double the cavity protection with 10% nHAp and Xylitol</li><li>Manages Hypersensitivity</li><li>pH Balancing</li><li>Low Abrasivity</li><li>Backed by Science</li></ul>",
+            "card_link": "<ul><li>Good for all ages</li><li>Manages Hypersensitivity</li><li>pH Balancing</li><li>Low Abrasivity</li><li>Backed by Science</li></ul>",
             "card_img": "shopify://shop_images/image_18_5.png"
           }
         },
@@ -556,7 +556,7 @@
             "card_top_text": "Dr. Jen’s",
             "card_headline": "Cool Mint Toothpaste",
             "card_subhead": "Fluorde Free Double Caries Protection with 10% nHAp and Xylitol",
-            "card_link": "<ul><li>Recommended for ages 6 and up</li><li>Double the cavity protection with 10% nHAp and Xylitol</li><li>Manages Hypersensitivity</li><li>Contains Dr. Jen’s proprietary blend of essential oils designed to manage halitosis and fight gingivitis.</li><li>Backed by Science</li></ul>",
+            "card_link": "<ul><li>Recommended for ages 6 and up</li><li>Manages Hypersensitivity</li><li>Contains Dr. Jen’s proprietary blend of essential oils designed to manage halitosis and fight gingivitis.</li><li>Backed by Science</li></ul>",
             "card_img": "shopify://shop_images/image_18_6.png"
           }
         }
